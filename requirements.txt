@@ -1,0 +1,105 @@
+Phase 1: Setup & Preparation
+Create a new folder on your computer called retail-sales-analysis.
+Inside it, create these folders:
+data
+notebooks
+images (for charts later)
+
+Open the project folder in VS Code / Jupyter / Cursor / whatever you use.
+Create a virtual environment and install the required libraries (pandas, numpy, matplotlib, seaborn).
+Create a file called requirements.txt and list the libraries you installed.
+
+
+Phase 2: Get the Dataset
+Go to Kaggle and search for “Sample Superstore Dataset” (or “Superstore Sales Dataset”).
+Download the CSV file.
+Put the CSV file inside the data folder and rename it to something clean like superstore.csv.
+
+
+Phase 3: Create the Main Notebook
+Inside the notebooks folder, create a new Jupyter Notebook called sales_analysis.ipynb.
+At the top of the notebook, write a clear title and short introduction (what the project is about and what questions you want to answer).
+
+
+Phase 4: Load & First Look at the Data
+Load the CSV into a Pandas DataFrame.
+Display the first few rows, last few rows, and random sample of rows.
+Check the shape (number of rows and columns).
+Check column names and data types.
+Check basic info (info method) and statistical summary (describe).
+Write 3–4 observations about what you notice.
+
+
+Phase 5: Data Cleaning
+Check for missing values in every column.
+Decide how to handle missing values (drop or fill) and do it.
+Check for duplicate rows and remove them if any exist.
+Convert date columns to proper datetime format.
+Check for any wrong or inconsistent data (example: negative sales, zero quantity, etc.) and fix them.
+Make sure column names are clean and consistent (optional but good).
+
+
+Phase 6: Feature Engineering (Create Useful New Columns)Create these new columns:
+Profit Margin (Profit / Sales)
+Order Year-Month (for time trends)
+This step is important — it makes later analysis much easier.
+
+
+Phase 7: Exploratory Data Analysis (Main Part)Do these analyses one by one. After each analysis, write a short insight.
+Overall Performance
+Total Sales, Total Profit, Total Quantity, Average Discount
+Overall Profit Margin
+Category & Sub-Category Analysis
+Sales and Profit by Category
+Sales and Profit by Sub-Category
+Which Category/Sub-Category is most and least profitable?
+Regional Analysis
+Sales and Profit by Region
+Sales and Profit by State
+Top 10 and Bottom 10 States by Profit
+Top 10 Cities by Sales and by Profit
+Customer & Segment Analysis
+Sales and Profit by Segment (Consumer, Corporate, Home Office)
+Top 10 Customers by Sales and by Profit
+Time-based Analysis
+Monthly Sales and Profit trend
+Yearly Sales and Profit
+Best and worst months
+Discount Analysis
+Relationship between Discount and Profit
+Average Profit at different discount levels
+Product Analysis
+Top 10 Products by Sales
+Top 10 Products by Profit
+Products that give high sales but low/negative profit
+
+
+Phase 8: Use NumPy Meaningfully (Important for Portfolio)Do at least these:
+Convert important columns (Sales, Profit, Quantity, Discount) into NumPy arrays.
+Calculate correlation between Sales, Quantity, Discount, and Profit using NumPy.
+Use NumPy for percentage calculations and growth rates.
+Do some boolean filtering with NumPy arrays.
+Create a small random sample of the data using NumPy for testing.
+This shows you understand both libraries, not just Pandas.Phase 9: Visualizations (Recommended)Create 6–8 clear charts and save them in the images folder:
+Bar charts for Category, Region, Segment
+Line chart for monthly/yearly trend
+Scatter plot (Discount vs Profit)
+Heatmap for correlation
+Horizontal bar for Top 10 products/states
+Phase 10: Insights & Conclusion
+Write 8–10 clear business insights (this is very important).
+Write a short conclusion: What did you learn? What recommendations would you give to the business?
+Mention limitations of the analysis.
+Phase 11: Make it GitHub Ready
+Write a professional README.md with:
+Project title
+Short description
+Dataset source
+Technologies used
+Key Insights (bullet points)
+How to run the project
+Screenshots of 2–3 best charts
+
+Make sure the notebook is clean (remove unnecessary cells, add markdown headings).
+Push everything to a new GitHub repository.
+Give the repository a clear name like retail-sales-analysis or superstore-sales-eda.
